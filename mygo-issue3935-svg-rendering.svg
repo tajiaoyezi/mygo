@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="556" viewBox="0 0 920 556" role="img" aria-label="Before and after SVG rendering comparison for MyGo issue 3935">
+  <defs>
+    <clipPath id="clip-before-stats">
+      <rect x="46" y="206" width="386" height="128" rx="6"/>
+    </clipPath>
+    <clipPath id="clip-before-langs">
+      <rect x="46" y="370" width="270" height="114" rx="6"/>
+    </clipPath>
+    <clipPath id="clip-before-bar">
+      <rect x="68" y="410" width="226" height="7" rx="3.5"/>
+    </clipPath>
+    <clipPath id="clip-after-bar">
+      <rect x="510" y="410" width="226" height="7" rx="3.5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0.5" y="0.5" width="919" height="555" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+
+  <!-- Header -->
+  <text x="28" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16.5" font-weight="700" fill="#0F172A">MyGo internal/svg — README Badges &amp; Stats Cards (#3935)</text>
+  <text x="28" y="54" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#64748B">CSS font shorthand weights · inline data:image/svg+xml &lt;image&gt; · CSS transform/origin · forwards @keyframes</text>
+
+  <!-- Binary size pill -->
+  <rect x="742" y="20" width="150" height="26" rx="13" fill="#DCFCE7" stroke="#86EFAC"/>
+  <text x="817" y="37" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" fill="#15803D">Binary delta: +0 B</text>
+
+  <!-- ==================== LEFT PANEL: BEFORE ==================== -->
+  <rect x="28" y="72" width="422" height="426" rx="10" fill="#FFFFFF" stroke="#FECACA"/>
+  <path d="M28 82 Q28 72 38 72 H440 Q450 72 450 82 V106 H28 Z" fill="#FEF2F2"/>
+  <line x1="28" y1="106" x2="450" y2="106" stroke="#FECACA"/>
+  <circle cx="46" cy="89" r="4.5" fill="#DC2626"/>
+  <text x="58" y="93.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#991B1B">Before</text>
+  <text x="110" y="93.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#B91C1C">v1.0.0-beta.13</text>
+
+  <!-- Before: Shields badges -->
+  <text x="46" y="128" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#64748B">Shields.io badges (embedded &lt;image&gt; skipped)</text>
+
+  <!-- Before badge 1: miHoYo -->
+  <rect x="46" y="138" width="180" height="28" fill="#6C63FF"/>
+  <rect x="55" y="144" width="48" height="16" rx="2" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-dasharray="3 2"/>
+  <text x="165" y="156" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">MIHOYO GAMES</text>
+
+  <!-- Before badge 2: Discord -->
+  <rect x="236" y="138" width="96" height="28" fill="#555555"/>
+  <rect x="332" y="138" width="84" height="28" fill="#5865F2"/>
+  <rect x="245" y="145" width="14" height="14" rx="2" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-dasharray="2.5 2"/>
+  <text x="294" y="156" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="9.5" fill="#FFFFFF">DISCORD</text>
+  <text x="374" y="156" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">NIUHUAN</text>
+
+  <!-- Before: GitHub Stats Card -->
+  <text x="46" y="196" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#64748B">GitHub Stats (font: 600/800 → 600px/800px, opacity: 0 stuck)</text>
+  <rect x="46" y="206" width="386" height="128" rx="6" fill="#FFFEFE" stroke="#E4E2E2"/>
+
+  <g clip-path="url(#clip-before-stats)">
+    <!-- 600px blue header stroke bottom protruding at top-left -->
+    <rect x="92" y="206" width="26" height="20" fill="#2F80ED"/>
+    <!-- 800px giant "A" overflowing the right side -->
+    <path d="M274 334 L344 206 H396 L444 334 H406 L392 294 H326 L312 334 Z M336 270 H384 L360 206 Z" fill="#434D58"/>
+    <!-- Full closed circle (no -90deg rotation or rankAnimation dashoffset) -->
+    <circle cx="362" cy="272" r="24" fill="none" stroke="#2F80ED" stroke-width="5"/>
+    <!-- Annotation for invisible stagger rows -->
+    <rect x="64" y="254" width="204" height="58" rx="5" fill="#FEF2F2" stroke="#FCA5A5" stroke-dasharray="4 3"/>
+    <text x="166" y="279" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600" fill="#B91C1C">.stagger { opacity: 0 }</text>
+    <text x="166" y="296" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#991B1B">4 stat rows invisible</text>
+  </g>
+  <rect x="46" y="206" width="386" height="128" rx="6" fill="none" stroke="#E4E2E2"/>
+
+  <!-- Before: Top Languages Card -->
+  <text x="46" y="360" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#64748B">Most Used Languages (600px header, opacity: 0 legend)</text>
+  <rect x="46" y="370" width="270" height="114" rx="6" fill="#FFFEFE" stroke="#E4E2E2"/>
+  <g clip-path="url(#clip-before-langs)">
+    <!-- 600px blue header strokes clipping into top edge -->
+    <rect x="86" y="370" width="24" height="18" fill="#2F80ED"/>
+    <polygon points="274,370 296,370 302,386 284,386" fill="#2F80ED"/>
+    <!-- Progress bar still visible -->
+    <g clip-path="url(#clip-before-bar)">
+      <rect x="68" y="410" width="93.5" height="7" fill="#DEA584"/>
+      <rect x="161.5" y="410" width="77.9" height="7" fill="#00B4AB"/>
+      <rect x="239.4" y="410" width="21.2" height="7" fill="#F34B7D"/>
+      <rect x="260.6" y="410" width="15.7" height="7" fill="#B07219"/>
+      <rect x="276.3" y="410" width="13.2" height="7" fill="#555555"/>
+      <rect x="289.5" y="410" width="4.5" height="7" fill="#41B883"/>
+    </g>
+    <!-- Annotation for invisible language legend -->
+    <rect x="68" y="430" width="226" height="40" rx="5" fill="#FEF2F2" stroke="#FCA5A5" stroke-dasharray="4 3"/>
+    <text x="181" y="454" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="600" fill="#B91C1C">6 language items invisible (opacity: 0)</text>
+  </g>
+  <rect x="46" y="370" width="270" height="114" rx="6" fill="none" stroke="#E4E2E2"/>
+
+  <!-- ==================== RIGHT PANEL: AFTER ==================== -->
+  <rect x="470" y="72" width="422" height="426" rx="10" fill="#FFFFFF" stroke="#BBF7D0"/>
+  <path d="M470 82 Q470 72 480 72 H882 Q892 72 892 82 V106 H470 Z" fill="#F0FDF4"/>
+  <line x1="470" y1="106" x2="892" y2="106" stroke="#BBF7D0"/>
+  <circle cx="488" cy="89" r="4.5" fill="#16A34A"/>
+  <text x="500" y="93.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#166534">After</text>
+  <text x="544" y="93.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#15803D">this PR</text>
+
+  <!-- After: Shields badges -->
+  <text x="488" y="128" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#64748B">Shields.io badges (inline SVG logos rendered)</text>
+
+  <!-- After badge 1: miHoYo with actual vector logo -->
+  <rect x="488" y="138" width="180" height="28" fill="#6C63FF"/>
+  <svg x="496" y="145" width="49" height="13.5" viewBox="0 0 24 6.4">
+    <path fill="#FFFFFF" d="M6.939 0a0.65 0.65 0 0 0-0.653 0.653 0.65 0.65 0 0 0 0.653 0.653 0.65 0.65 0 0 0 0.653-0.653 0.65 0.65 0 0 0-0.653-0.653m-5.506 1.886A1.43 1.43 0 0 0 0 3.318v2.474a0.59 0.59 0 0 0 0.592 0.592 0.59 0.59 0 0 0 0.592-0.592v-2.25a0.464 0.464 0 0 1 0.465-0.464 0.464 0.464 0 0 1 0.465 0.465v2.249a0.59 0.59 0 1 0 1.184 0v-2.25a0.464 0.464 0 0 1 0.465-0.464 0.464 0.464 0 0 1 0.465 0.465v1.208c0.001 0.914 0.736 1.649 1.65 1.649s1.649-0.735 1.649-1.649V2.69a0.59 0.59 0 0 0-0.592-0.592 0.59 0.59 0 0 0-0.592 0.592v2.037a0.464 0.464 0 0 1-0.465 0.465 0.464 0.464 0 0 1-0.466-0.465v-1.409a1.43 1.43 0 0 0-1.433-1.432c-0.448 0-0.853 0.202-1.115 0.525-0.033 0.04-0.08 0.079-0.158 0.079s-0.125-0.038-0.158-0.079a1.43 1.43 0 0 0-1.115-0.525M9.057 0.36a0.59 0.59 0 0 0-0.592 0.591v4.84a0.59 0.59 0 0 0 0.592 0.593 0.59 0.59 0 0 0 0.592-0.592v-1.588a0.27 0.27 0 0 1 0.27-0.27h0.636a0.27 0.27 0 0 1 0.27 0.27v1.588a0.59 0.59 0 0 0 0.591 0.592 0.59 0.59 0 0 0 0.592-0.592V0.95a0.59 0.59 0 0 0-0.592-0.592 0.59 0.59 0 0 0-0.592 0.592v1.465a0.27 0.27 0 0 1-0.269 0.27h-0.637a0.27 0.27 0 0 1-0.269-0.27V0.951a0.59 0.59 0 0 0-0.592-0.592m7.784 0a0.286 0.286 0 0 0-0.203 0.47l1.166 2.11v2.853a0.59 0.59 0 0 0 0.592 0.592 0.59 0.59 0 0 0 0.592-0.592v-2.853l1.166-2.11c0.168-0.233-0.015-0.47-0.203-0.47h-0.606a0.27 0.27 0 0 0-0.218 0.126l-0.65 1.188c-0.017 0.03-0.046 0.041-0.077 0.041s-0.063-0.01-0.08-0.04l-0.655-1.19a0.27 0.27 0 0 0-0.218-0.125z m-3.776 1.2c-0.032 0-0.053 0.155-0.053 0.368s0.041 0.416 0.082 0.416c0.04 0 0.04-0.025 0.237-0.196s0.228-0.171 0.228-0.22-0.073-0.09-0.245-0.213c-0.171-0.122-0.216-0.155-0.249-0.155m3.437 0c-0.032 0-0.077 0.033-0.249 0.155s-0.245 0.164-0.245 0.213 0.033 0.048 0.229 0.22 0.196 0.196 0.237 0.196 0.081-0.204 0.081-0.416-0.02-0.368-0.053-0.368m-1.718 0.343c-1.082 0-1.96 1.006-1.96 2.245s0.878 2.245 1.96 2.245 1.959-1.005 1.959-2.245-0.877-2.245-1.96-2.245m0 1.118c0.541 0 0.98 0.506 0.98 1.127 0 0.622-0.438 1.126-0.98 1.126s-0.979-0.504-0.979-1.126c0-0.62 0.44-1.127 0.98-1.127m8.685-1.33c-0.334 0-0.498 0.147-0.596 0.22s-0.18 0.147-0.269 0.147c-0.229 0-0.392-0.155-0.849-0.155-1.082 0-1.96 1.005-1.96 2.245s0.878 2.245 1.96 2.245 1.96-1.005 1.96-2.245c0-0.452-0.12-0.894-0.343-1.267-0.037-0.096-0.05-0.194-0.05-0.386 0-0.265 0.128-0.46 0.27-0.56a0.8 0.8 0 0 1 0.408-0.138 1.2 1.2 0 0 0-0.53-0.106m-1.715 1.33c0.54 0 0.98 0.505 0.98 1.127s-0.439 1.126-0.98 1.126-0.98-0.504-0.98-1.126c0-0.62 0.44-1.126 0.98-1.127"/>
+  </svg>
+  <text x="607" y="156" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">MIHOYO GAMES</text>
+
+  <!-- After badge 2: Discord with actual vector logo -->
+  <rect x="678" y="138" width="96" height="28" fill="#555555"/>
+  <rect x="774" y="138" width="84" height="28" fill="#5865F2"/>
+  <svg x="687" y="145" width="14" height="14" viewBox="0 0 24 24">
+    <path fill="#FFFFFF" d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/>
+  </svg>
+  <text x="736" y="156" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="9.5" fill="#FFFFFF">DISCORD</text>
+  <text x="816" y="156" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">NIUHUAN</text>
+
+  <!-- After: GitHub Stats Card -->
+  <text x="488" y="196" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#64748B">GitHub Stats (correct font size, settled rows, -90deg arc)</text>
+  <rect x="488" y="206" width="386" height="128" rx="6" fill="#FFFEFE" stroke="#E4E2E2"/>
+
+  <text x="508" y="232" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="14.5" font-weight="600" fill="#2F80ED">niuhuan's GitHub Stats</text>
+  <g font-family="'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="700" fill="#434D58">
+    <text x="508" y="256">Total Stars Earned:</text>
+    <text x="668" y="256">23.6k</text>
+    <text x="508" y="276">Total Commits (2026):</text>
+    <text x="668" y="276">710</text>
+    <text x="508" y="296">Total PRs:</text>
+    <text x="668" y="296">81</text>
+    <text x="508" y="316">Total Issues:</text>
+    <text x="668" y="316">156</text>
+  </g>
+  <!-- Rank ring with 12-o'clock start and settled dashoffset -->
+  <circle cx="798" cy="274" r="30" fill="none" stroke="#2F80ED" stroke-width="5" opacity="0.2"/>
+  <circle cx="798" cy="274" r="30" fill="none" stroke="#2F80ED" stroke-width="5" stroke-linecap="round" opacity="0.82" stroke-dasharray="152 200" transform="rotate(-90 798 274)"/>
+  <text x="798" y="275" text-anchor="middle" dominant-baseline="central" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="19" font-weight="800" fill="#434D58">A</text>
+
+  <!-- After: Top Languages Card -->
+  <text x="488" y="360" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#64748B">Most Used Languages (header &amp; 6 settled legend items)</text>
+  <rect x="488" y="370" width="270" height="114" rx="6" fill="#FFFEFE" stroke="#E4E2E2"/>
+
+  <text x="510" y="395" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="14" font-weight="600" fill="#2F80ED">Most Used Languages</text>
+  <g clip-path="url(#clip-after-bar)">
+    <rect x="510" y="410" width="93.5" height="7" fill="#DEA584"/>
+    <rect x="603.5" y="410" width="77.9" height="7" fill="#00B4AB"/>
+    <rect x="681.4" y="410" width="21.2" height="7" fill="#F34B7D"/>
+    <rect x="702.6" y="410" width="15.7" height="7" fill="#B07219"/>
+    <rect x="718.3" y="410" width="13.2" height="7" fill="#555555"/>
+    <rect x="731.5" y="410" width="4.5" height="7" fill="#41B883"/>
+  </g>
+  <g font-family="'Segoe UI', Ubuntu, sans-serif" font-size="10" fill="#434D58">
+    <circle cx="515" cy="434" r="4" fill="#DEA584"/>
+    <text x="524" y="437.5">Rust 41.38%</text>
+    <circle cx="515" cy="452" r="4" fill="#00B4AB"/>
+    <text x="524" y="455.5">Dart 34.48%</text>
+    <circle cx="515" cy="470" r="4" fill="#F34B7D"/>
+    <text x="524" y="473.5">C++ 9.37%</text>
+
+    <circle cx="640" cy="434" r="4" fill="#B07219"/>
+    <text x="649" y="437.5">Java 6.93%</text>
+    <circle cx="640" cy="452" r="4" fill="#555555"/>
+    <text x="649" y="455.5">C 5.83%</text>
+    <circle cx="640" cy="470" r="4" fill="#41B883"/>
+    <text x="649" y="473.5">Vue 2.01%</text>
+  </g>
+
+  <!-- ==================== FOOTER SUMMARY CHIPS ==================== -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif">
+    <rect x="28" y="512" width="208" height="30" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="132" y="531" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">1. font: 600 18px → weight + size</text>
+
+    <rect x="246" y="512" width="208" height="30" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="350" y="531" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">2. data:image/svg+xml &lt;image&gt;</text>
+
+    <rect x="464" y="512" width="208" height="30" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="568" y="531" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">3. CSS transform &amp; origin</text>
+
+    <rect x="682" y="512" width="210" height="30" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="787" y="531" text-anchor="middle" font-size="11" font-weight="600" fill="#334155">4. @keyframes forwards state</text>
+  </g>
+</svg>
